@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23F0297A-8130-409C-9589-BAE01F9DCEFB}|IceTask36212CLoud\\IceTask36212CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask36212cloud\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F0297A-8130-409C-9589-BAE01F9DCEFB}|IceTask36212CLoud\\IceTask36212CLoud.csproj|solutionrelative:icetask36212cloud\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F0297A-8130-409C-9589-BAE01F9DCEFB}|IceTask36212CLoud\\IceTask36212CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask36212cloud\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23F0297A-8130-409C-9589-BAE01F9DCEFB}|IceTask36212CLoud\\IceTask36212CLoud.csproj|solutionrelative:icetask36212cloud\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\icetask2cloud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\icetask2cloud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\services\\tablestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\services\\tablestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|c:\\users\\akeev\\source\\repos\\icetask2cloud\\icetask2cloud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}|Icetask2CLoud\\Icetask2CLoud.csproj|solutionrelative:icetask2cloud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\IceTask36212CLoud\\local.settings.json",
+              "RelativeDocumentMoniker": "IceTask36212CLoud\\local.settings.json",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\IceTask36212CLoud\\local.settings.json",
+              "RelativeToolTip": "IceTask36212CLoud\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAADVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T22:31:54.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\IceTask36212CLoud\\Function1.cs",
+              "RelativeDocumentMoniker": "IceTask36212CLoud\\Function1.cs",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\IceTask36212CLoud\\Function1.cs",
+              "RelativeToolTip": "IceTask36212CLoud\\Function1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T22:31:52.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Program.cs",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Program.cs",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Program.cs",
+              "RelativeToolTip": "Icetask2CLoud\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:53:07.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\appsettings.json",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\appsettings.json",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\appsettings.json",
+              "RelativeToolTip": "Icetask2CLoud\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T21:14:54.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Icetask2CLoud\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T21:14:46.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Icetask2CLoud\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:12:09.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TableStorage.cs",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Services\\TableStorage.cs",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Services\\TableStorage.cs",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Services\\TableStorage.cs",
+              "RelativeToolTip": "Icetask2CLoud\\Services\\TableStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:07:02.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Icetask2CLoud.csproj",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Icetask2CLoud.csproj",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Icetask2CLoud.csproj",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Icetask2CLoud.csproj",
+              "RelativeToolTip": "Icetask2CLoud\\Icetask2CLoud.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T21:06:38.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Icetask2CLoud\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswD8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T21:04:52.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Models\\Customers.cs",
+              "RelativeDocumentMoniker": "Icetask2CLoud\\Models\\Customers.cs",
+              "ToolTip": "C:\\Users\\akeev\\source\\repos\\Icetask2CLoud\\Icetask2CLoud\\Models\\Customers.cs",
+              "RelativeToolTip": "Icetask2CLoud\\Models\\Customers.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:34:12.754Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Icetask2CLoud", "Icetask2CLoud\Icetask2CLoud.csproj", "{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IceTask36212CLoud", "IceTask36212CLoud\IceTask36212CLoud.csproj", "{23F0297A-8130-409C-9589-BAE01F9DCEFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2586EA9D-6138-4E61-A2C7-5CAE3F567B14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23F0297A-8130-409C-9589-BAE01F9DCEFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23F0297A-8130-409C-9589-BAE01F9DCEFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23F0297A-8130-409C-9589-BAE01F9DCEFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23F0297A-8130-409C-9589-BAE01F9DCEFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E9D63D6-C1FF-49B4-8FCB-FB1128578CFC}
+	EndGlobalSection
+EndGlobal
